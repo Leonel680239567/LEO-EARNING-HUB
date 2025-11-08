@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Money Mastery Mega Hub - Leonel B</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+body { background: linear-gradient(135deg,#1e3c72,#2a5298); color:#fff; }
+header { padding:50px 20px; text-align:center; }
+header h1 { font-size:3rem; color:#00ffff; text-shadow:0 0 10px #00ffff,0 0 20px #ff69b4; }
+header p { font-size:1.3rem; margin-top:15px; line-height:1.8; }
+
+.menu-btn { position:fixed; top:20px; left:20px; background:#ff69b4; border:none; color:#000; padding:15px 20px; font-size:1rem; cursor:pointer; border-radius:10px; box-shadow:0 0 15px #ff69b4,0 0 25px #00ffff; z-index:1000; transition:.3s; }
+.menu-btn:hover { background:#ff1493; }
+
+#sidebar { position:fixed; top:0; left:-320px; width:320px; height:100vh; background: rgba(0,0,0,0.95); padding:20px; overflow-y:auto; box-shadow:0 0 25px #ff69b4,0 0 35px #00ffff; transition:0.3s; z-index:999; }
+#sidebar.active { left:0; }
+#sidebar h2 { color:#00ffff; margin-bottom:25px; text-shadow:0 0 5px #00ffff,0 0 10px #ff69b4; }
+#sidebar button { background:none; border:2px solid #ff69b4; color:#fff; padding:12px; border-radius:10px; cursor:pointer; width:100%; text-align:left; margin-bottom:12px; text-shadow:0 0 5px #ff69b4; transition:.3s; font-size:1rem; }
+#sidebar button:hover { background:#ff69b4; color:#000; box-shadow:0 0 15px #ff69b4,0 0 25px #00ffff; }
+
+#sidebar .contact-admin { margin-top:25px; }
+#sidebar .contact-admin a { display:block; background:#25D366; color:#fff; padding:12px; text-decoration:none; border-radius:10px; text-align:center; font-weight:bold; box-shadow:0 0 12px #00ff99,0 0 22px #25d366; margin-top:12px; }
+#sidebar .contact-admin a:hover { background:#128C7E; box-shadow:0 0 18px #00ff99,0 0 28px #25d366; }
+
+main { margin-left:0; padding:30px; transition:.3s; }
+main.shift { margin-left:320px; }
+
+section { display:none; margin-bottom:60px; }
+section.active { display:block; }
+section h2 { font-size:2.5rem; color:#00ffff; margin-bottom:20px; text-shadow:0 0 5px #00ffff,0 0 10px #ff69b4; }
+section h3 { font-size:1.6rem; margin-top:15px; margin-bottom:12px; color:#ff69b4; cursor:pointer; }
+section ul { margin-left:25px; margin-bottom:25px; display:none; line-height:1.8; }
+section ul.active { display:block; }
+p.note { background: rgba(255,255,255,0.1); padding:12px; border-left:5px solid #ff69b4; margin-bottom:18px; border-radius:6px; font-size:1rem; line-height:1.8; }
+
+footer { text-align:center; padding:25px; color:#ff69b4; text-shadow:0 0 12px #ff69b4; font-size:1rem; }
+</style>
+</head>
+<body>
+
+<button class="menu-btn" onclick="toggleSidebar()">☰ Menu</button>
+
+<div id="sidebar">
+<h2>Leonel B Presents</h2>
+<button onclick="showSection('online')">Online Businesses</button>
+<button onclick="showSection('investing')">Investing</button>
+<button onclick="showSection('freelance')">Freelancing</button>
+<button onclick="showSection('passive')">Passive Income</button>
+<button onclick="showSection('side')">Side Hustles</button>
+<button onclick="showSection('mindset')">Business Mindset</button>
+<button onclick="showSection('advanced')">Advanced Methods</button>
+
+<div class="contact-admin">
+<h3>Contact Admin (Leonel B)</h3>
+<a href="https://wa.me/237680239567" target="_blank">Message on WhatsApp</a>
+</div>
+</div>
+
+<header>
+<h1>Money Mastery Mega Hub</h1>
+<p>Welcome! Leonel B’s ultimate beginner-friendly money-making guide. This website explains step by step, gives examples, and teaches everything like a patient teacher. Anyone can understand, even with zero experience.</p>
+</header>
+
+<main id="mainContent">
+
+<!-- =================== Online Businesses =================== -->
+<section id="online">
+<h2>Online Businesses</h2>
+<p class="note">Online businesses are ways to earn money via the internet. You don’t need a shop. You can sell products, services, or promote items. Each method below has **clear steps, examples, and beginner tips**.</p>
+
+<h3 onclick="toggleLesson(this)">1. E-commerce</h3>
+<ul>
+<li>Step 1: Choose products people need or want (phone accessories, fashion, handmade crafts).</li>
+<li>Step 2: Set up store on Shopify, Wix, or WooCommerce.</li>
+<li>Step 3: Source products: wholesale or dropshipping.</li>
+<li>Step 4: Set up payments: PayPal, Stripe, or mobile money.</li>
+<li>Step 5: Promote: social media posts, ads, friends/family sharing.</li>
+<li>Tip: Start small. Focus on one product to avoid confusion.</li>
+<li>Example: Sell a trendy phone case on Instagram. Offer first 10 buyers a discount.</li>
+<li>Beginner Exercise: Take 3 photos of a product at home and write simple description as if explaining to a friend.</li>
+</ul>
+
+<h3 onclick="toggleLesson(this)">2. Dropshipping</h3>
+<ul>
+<li>Step 1: Find a reliable supplier online (AliExpress, Oberlo).</li>
+<li>Step 2: List products on your store without holding inventory.</li>
+<li>Step 3: Market products on social media.</li>
+<li>Step 4: Customer buys → supplier ships → you manage communication.</li>
+<li>Tip: Avoid very cheap or unknown suppliers; quality is key.</li>
+<li>Example: Sell fitness gadgets. Post clear images and explanations.</li>
+<li>Exercise: Research one supplier and write down product, price, and shipping time.</li>
+</ul>
+
+<h3 onclick="toggleLesson(this)">3. Affiliate Marketing</h3>
+<ul>
+<li>Step 1: Join programs like Amazon, ClickBank, or Jumia.</li>
+<li>Step 2: Share links on blogs, YouTube, or social media.</li>
+<li>Step 3: Earn commission per sale through your link.</li>
+<li>Tip: Only recommend products you trust.</li>
+<li>Example: Review a smartphone on YouTube. Include affiliate link in description.</li>
+<li>Exercise: Pick 1 product and write a short description explaining why it's useful.</li>
+</ul>
+
+<h3 onclick="toggleLesson(this)">4. Blogging & YouTube</h3>
+<ul>
+<li>Step 1: Pick a topic you enjoy (tech, cooking, fashion).</li>
+<li>Step 2: Create blog (WordPress) or YouTube channel.</li>
+<li>Step 3: Post content regularly.</li>
+<li>Step 4: Monetize via ads, sponsorships, or affiliate links.</li>
+<li>Tip: Speak slowly, show every step, use simple words.</li>
+<li>Example: Teach camera basics. Record each step clearly.</li>
+<li>Exercise: Record a 1-minute video explaining something you know well.</li>
+</ul>
+
+<h3 onclick="toggleLesson(this)">5. Social Media Marketing</h3>
+<ul>
+<li>Step 1: Pick platform (Instagram, TikTok, Facebook).</li>
+<li>Step 2: Choose niche (food, fashion, tech).</li>
+<li>Step 3: Grow audience: post regularly, interact with followers.</li>
+<li>Step 4: Offer services to businesses: posting, ads, consultation.</li>
+<li>Tip: Learn basic editing, captions, hashtags.</li>
+<li>Example: Manage Instagram for bakery. Post photos, respond to messages daily.</li>
+<li>Exercise: Create a simple post for a local business and show it to friends/family.</li>
+</ul>
+</section>
+
+<!-- =================== Investing =================== -->
+<section id="investing">
+<h2>Investing</h2>
+<p class="note">Investing is using your money to make more money. Start small, learn carefully, and avoid risky moves until you understand. Below are beginner-friendly methods:</p>
+
+<h3 onclick="toggleLesson(this)">1. Stocks</h3>
+<ul>
+<li>Step 1: Open brokerage account.</li>
+<li>Step 2: Research companies.</li>
+<li>Step 3: Buy small amount of shares.</li>
+<li>Step 4: Hold for months or years.</li>
+<li>Tip: Only invest what you can afford to lose.</li>
+<li>Example: Buy 1 share of a tech company and observe price over time.</li>
+<li>Exercise: Pick a company you like and write why you think it may grow.</li>
+</ul>
+
+<h3 onclick="toggleLesson(this)">2. Cryptocurrency</h3>
+<ul>
+<li>Step 1: Create secure wallet (Trust Wallet, Coinbase).</li>
+<li>Step 2: Learn Bitcoin, Ethereum basics.</li>
+<li>Step 3: Start with small amount.</li>
+<li>Step 4: Never share private keys.</li>
+<li>Tip: Crypto is risky; only use disposable money.</li>
+<li>Example: Buy $5 of Bitcoin weekly and track progress.</li>
+<li>Exercise: Write 3 risks and 3 benefits of cryptocurrency investment.</li>
+</ul>
+
+<h3 onclick="toggleLesson(this)">3. Real Estate</h3>
+<ul>
+<li>Step 1: Learn local property prices.</li>
+<li>Step 2: Start small: room, land, or apartment.</li>
+<li>Step 3: Rent or sell for profit later.</li>
+<li>Tip: Think long-term, invest in areas with demand.</li>
+<li>Example: Rent a small apartment to students.</li>
+<li>Exercise: Research one property in your area and write its monthly rent.</li>
+</ul>
+</section>
+
+<!-- =================== Freelancing =================== -->
+<section id="freelance">
+<h2>Freelancing</h2>
+<p class="note">Freelancing means offering your skills to clients online or offline. You can start with no experience and grow gradually.</p>
+
+<h3 onclick="toggleLesson(this)">1. Writing & Content Creation</h3>
+<ul>
+<li>Step 1: Choose topic: blogs, social media captions, technical writing.</li>
+<li>Step 2: Create portfolio: samples or practice pieces.</li>
+<li>Step 3: Join platforms: Fiverr, Upwork, Freelancer.</li>
+<li>Step 4: Apply for small jobs first.</li>
+<li>Tip: Deliver quality work on time; your reputation matters.</li>
+<li>Example: Write a 200-word article about cooking.</li>
+<li>Exercise: Write a small sample article and save it for portfolio.</li>
+</ul>
+
+<h3 onclick="toggleLesson(this)">2. Graphic Design</h3>
+<ul>
+<li>Step 1: Learn tools like Canva, Photoshop, or Illustrator.</li>
+<li>Step 2: Create sample designs: posters, logos, social media images.</li>
+<li>Step 3: Join freelancing platforms.</li>
+<li>Tip: Start simple, focus on quality and clarity.</li>
+<li>Example: Make a simple logo for a friend’s business.</li>
+<li>Exercise: Design a 1-page social media post and show it to someone.</li>
+</ul>
+
+<h3 onclick="toggleLesson(this)">3. Video Editing</h3>
+<ul>
+<li>Step 1: Learn basic editing software (CapCut, DaVinci Resolve, Premiere Pro).</li>
+<li>Step 2: Make practice videos (family, friends, small projects).</li>
+<li>Step 3: Offer services on Fiverr, Upwork, or local contacts.</li>
+<li>Tip: Beginners should charge small fees to gain experience.</li>
+<li>Example: Edit a 30-second clip with music and text overlay.</li>
+<li>Exercise: Make a short video tutorial of 1–2 minutes and practice voiceover.</li>
+</ul>
+</section>
+
+<!-- Additional sections for Passive Income, Side Hustles, Business Mindset, Advanced Methods can follow the same style -->
+
+<footer>
+&copy; 2025 Leonel B | WhatsApp: +237680239567
+</footer>
+
+<div style="position:fixed; bottom:10px; right:10px; color:rgba(255,255,255,0.1); font-size:2rem; pointer-events:none; user-select:none; z-index:10000;">Leonel B</div>
+
+<script>
+function toggleSidebar(){
+  document.getElementById('sidebar').classList.toggle('active');
+  document.getElementById('mainContent').classList.toggle('shift');
+}
+
+function showSection(id){
+  const sections = document.querySelectorAll('main section');
+  sections.forEach(sec => sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  toggleSidebar();
+}
+
+function toggleLesson(element){
+  const nextUL = element.nextElementSibling;
+  if(nextUL) nextUL.classList.toggle('active');
+}
+
+showSection('online');
+</script>
+</body>
+</html>
